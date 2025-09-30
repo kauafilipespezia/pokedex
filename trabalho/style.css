@@ -1,0 +1,78 @@
+html {
+    background-image: url(fundos.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center center; 
+    background-size: cover;
+  }
+
+.titulo{
+    color: rgb(0, 0, 0);
+    font-size: 7vh;
+    justify-content: center;
+    display: flex;
+    box-shadow: 1px 1px 8px black;
+    background-color: #0331fc57;
+}
+.pokemon{
+    background-color: rgba(90, 230, 223, 0.507);
+    width: 51vh;
+    border-radius: 5%;
+    padding: 50px;
+    box-shadow:  1px 1px 8px  rgba(0, 0, 0, 0.753);
+    backdrop-filter: blur(4px);
+    margin-left: auto;
+    margin-right: auto;
+}
+.titulo2{
+    color: rgb(0, 0, 0);
+    font-size: 5vh;
+    position: relative;
+    justify-content: center;
+    display: flex;
+}
+.numero{
+    justify-content: center;
+    display: flex;
+}
+.tipo1{
+    color: white;
+    font-size: 4vh;
+    background-color: #0331fc;
+    border-radius: 20px;
+    text-align: center;
+    padding: 10px;
+}
+.fonte{
+    font-family: '', cursive;
+    color: rgb(0, 0, 0);
+    font-size: 5vh;
+    position: relative;
+    justify-content: center;
+    display: flex;
+}
+.descricao{
+    color: white;
+    font-size: 3vh;
+    background-color: rgb(44, 38, 38);
+    border-radius: 2vh;
+    padding: 2vh;
+}
+.pokm2{
+    padding: 50px;
+    box-shadow:  1px 1px 8px  rgba(0, 0, 0, 0.753);
+    margin-top: 20px;
+    background: linear-gradient(#ffffff, #3b1f52);
+}
+.tipo2{
+    color: white;
+    font-size: 4vh;
+    background-color: #0e132b;
+    border-radius: 20px;
+    text-align: center;
+     padding: 10px;
+}
+
+.container{
+    display: flex;
+}
